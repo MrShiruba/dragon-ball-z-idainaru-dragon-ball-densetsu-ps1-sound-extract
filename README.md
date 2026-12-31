@@ -1,4 +1,4 @@
-# idainaru-densetsu-ps1-sound
+# Dragon Ball Z: Idainaru Dragon Ball Densetsu (PS1) – sound extractor
 
 Sound extraction and reinsertion for **Idainaru Dragon Ball Densetsu**
 (偉大なるドラゴンボール伝説, PlayStation, Japan, SLPS-00355).
